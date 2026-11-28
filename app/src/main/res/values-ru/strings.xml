@@ -1,0 +1,31 @@
+<resources>
+    <string name="sign_in_title">Вход на сервер принтера</string>
+    <string name="server_url">Адрес сервера</string>
+    <string name="invalid_server_url">Введите корректный адрес HTTP или HTTPS.</string>
+    <string name="password">Пароль сервера</string>
+    <string name="remember_credentials">Запомнить вход на этом устройстве</string>
+    <string name="sign_in">Войти</string>
+    <string name="signing_in">Вход…</string>
+    <string name="checking_session">Проверка подключения…</string>
+    <string name="signing_out">Выход…</string>
+    <string name="connection_title">Нет подключения</string>
+    <string name="connection_menu">Подключение</string>
+    <string name="change_server">Сменить сервер</string>
+    <string name="confirm_server">Подтверждение адреса сервера</string>
+    <string name="confirm_server_message">Отправить введённый пароль на %1$s и войти?</string>
+    <string name="connect">Подтвердить и войти</string>
+    <string name="cancel">Отмена</string>
+    <string name="close_app">Закрыть приложение</string>
+    <string name="refresh">Перезагрузить WebUI</string>
+    <string name="retry">Повторить</string>
+    <string name="sign_out">Выйти и удалить данные входа</string>
+    <string name="network_problem">Не удалось подключиться к серверу. Проверьте сеть или VPN.</string>
+    <string name="server_problem">Сервер временно недоступен.</string>
+    <string name="response_problem">Сервер вернул неожиданный ответ.</string>
+    <string name="rate_limited">Сервер ограничил число попыток входа. Повторите позже.</string>
+    <string name="storage_problem">Не удалось прочитать или обновить зашифрованные данные входа.</string>
+    <string name="web_view_problem">Не удалось загрузить интерфейс принтера.</string>
+    <string name="logout_unconfirmed">Данные входа удалены с устройства. Сервер не подтвердил выход.</string>
+    <string name="wrong_password">Сервер отклонил пароль. Введите текущий пароль.</string>
+    <string name="session_expired">Срок действия сеанса истёк. Войдите снова.</string>
+</resources>

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name" translatable="false">NozzleRelay</string>
+    <string name="sign_in_title">Sign in to the printer server</string>
+    <string name="server_url">Server URL</string>
+    <string name="invalid_server_url">Enter a valid HTTP or HTTPS URL.</string>
+    <string name="password">Server password</string>
+    <string name="remember_credentials">Remember sign-in on this device</string>
+    <string name="sign_in">Sign in</string>
+    <string name="signing_in">Signing in…</string>
+    <string name="checking_session">Checking connection…</string>
+    <string name="signing_out">Signing out…</string>
+    <string name="connection_title">Connection unavailable</string>
+    <string name="connection_menu">Connection</string>
+    <string name="change_server">Change server</string>
+    <string name="confirm_server">Confirm server address</string>
+    <string name="confirm_server_message">Send the password you entered to %1$s and sign in?</string>
+    <string name="connect">Confirm and sign in</string>
+    <string name="cancel">Cancel</string>
+    <string name="close_app">Close app</string>
+    <string name="refresh">Reload WebUI</string>
+    <string name="retry">Retry</string>
+    <string name="sign_out">Sign out and forget sign-in</string>
+    <string name="network_problem">Could not reach the server. Check the network or VPN connection.</string>
+    <string name="server_problem">The server is temporarily unavailable.</string>
+    <string name="response_problem">The server returned an unexpected response.</string>
+    <string name="rate_limited">The server limited sign-in attempts. Wait before trying again.</string>
+    <string name="storage_problem">Could not read or update encrypted sign-in data.</string>
+    <string name="web_view_problem">Could not load the printer interface.</string>
+    <string name="logout_unconfirmed">Sign-in data was removed from this device. The server did not confirm sign-out.</string>
+    <string name="wrong_password">The server rejected the password. Enter the current password.</string>
+    <string name="session_expired">The session expired. Sign in again.</string>
+</resources>
